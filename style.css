@@ -1,0 +1,515 @@
+
+/* =====================================
+   1. UNIVERSAL STYLING
+===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F3EEFF;
+    color: #493264;
+}
+
+
+/* =====================================
+   2. NAVIGATION BAR
+===================================== */
+
+.navbar {
+    width: 100%;
+    min-height: 75px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 8%;
+
+    background-color: #FFFFFF;
+
+    box-shadow: 0 3px 15px rgba(90, 55, 130, 0.08);
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #604486;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #725C91;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #9870CE;
+}
+
+
+/* =====================================
+   3. WELCOME PAGE
+===================================== */
+
+.welcome-page {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Welcome Main Container */
+
+.welcome-container {
+    flex: 1;
+
+    width: 100%;
+    max-width: 1200px;
+
+    margin: auto;
+    padding: 65px 8%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 50px;
+}
+
+
+/* Welcome Content */
+
+.welcome-content {
+    flex: 1;
+    max-width: 650px;
+}
+
+.welcome-label {
+    color: #9870CE;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+    line-height: 1.6;
+}
+
+.welcome-content h1 {
+    font-size: 43px;
+    color: #493264;
+
+    margin: 20px 0 10px;
+}
+
+.welcome-content h1 span {
+    color: #9870CE;
+}
+
+.welcome-content h2 {
+    font-size: 24px;
+    color: #72549A;
+
+    margin-bottom: 25px;
+}
+
+.welcome-message {
+    font-size: 19px;
+    font-weight: bold;
+
+    line-height: 1.7;
+    color: #604486;
+}
+
+.journey-message,
+.thank-you {
+    font-size: 16px;
+    line-height: 1.9;
+
+    color: #76658D;
+}
+
+.thank-you {
+    font-weight: bold;
+}
+
+
+/* Explore Button */
+
+.explore-button {
+    display: inline-block;
+
+    margin-top: 20px;
+    padding: 15px 25px;
+
+    background-color: #9870CE;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 12px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.explore-button:hover {
+    background-color: #7650AF;
+    transform: translateY(-3px);
+}
+
+
+/* Decorative Section */
+
+.welcome-decoration {
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.decoration-card {
+    width: 300px;
+    min-height: 300px;
+
+    padding: 35px 25px;
+
+    background-color: #E5D9F8;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow: 0 12px 30px rgba(90, 55, 130, 0.12);
+}
+
+.calculator-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.decoration-card h3 {
+    color: #604486;
+    font-size: 23px;
+}
+
+.decoration-card p {
+    color: #76658D;
+    line-height: 1.6;
+}
+
+.sparkle {
+    font-size: 25px;
+    margin-top: 25px;
+}
+
+
+/* =====================================
+   4. CALCULATOR PAGE
+===================================== */
+
+.calculator-page {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Calculator Main Section */
+
+.calculator-main {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 35px 15px;
+}
+
+.calculator-heading {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.calculator-heading h1 {
+    font-size: 30px;
+    color: #493264;
+}
+
+.calculator-heading p {
+    color: #76658D;
+    line-height: 1.6;
+}
+
+
+/* Calculator Container */
+
+.Calculator {
+    background-color: #DCCAF5;
+
+    width: 320px;
+    padding: 20px;
+
+    border-radius: 22px;
+
+    box-shadow: 0 10px 30px rgba(90, 55, 130, 0.2);
+}
+
+
+/* Display Screen */
+
+.display {
+    background-color: #F9F6FF;
+
+    padding: 18px;
+
+    border-radius: 14px;
+    margin-bottom: 15px;
+
+    min-height: 90px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+
+    overflow: hidden;
+}
+
+
+/* Expression Display */
+
+.expression {
+    color: #9278B3;
+
+    font-size: 15px;
+    text-align: right;
+
+    min-height: 22px;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* Result Display */
+
+.result {
+    color: #493264;
+
+    font-size: 32px;
+    font-weight: bold;
+
+    text-align: right;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* Button Grid */
+
+.buttons {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 10px;
+}
+
+
+/* Common Button Styling */
+
+.buttons button {
+    background-color: #F1E9FC;
+    color: #503575;
+
+    border: none;
+
+    padding: 16px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    border-radius: 12px;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+/* Number Buttons */
+
+.buttons .number {
+    background-color: #F1E9FC;
+}
+
+
+/* Operator Buttons */
+
+.buttons .operator {
+    background-color: #B99ADE;
+    color: white;
+}
+
+
+/* Function Buttons */
+
+.buttons .function {
+    background-color: #C5AFE5;
+    color: #493264;
+}
+
+
+/* Equal Button */
+
+.buttons .equal {
+    background-color: #9870CE;
+    color: white;
+
+    grid-column: span 4;
+}
+
+
+/* Hover Effect */
+
+.buttons button:hover {
+    filter: brightness(1.08);
+    transform: translateY(-2px);
+}
+
+
+/* Click Effect */
+
+.buttons button:active {
+    transform: scale(0.95);
+}
+
+
+/* Back Home Link */
+
+.back-home {
+    margin-top: 25px;
+
+    color: #7650AF;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.back-home:hover {
+    color: #493264;
+}
+
+
+/* =====================================
+   5. FOOTER
+===================================== */
+
+.footer {
+    width: 100%;
+
+    padding: 18px;
+
+    text-align: center;
+
+    background-color: #FFFFFF;
+
+    color: #76658D;
+
+    font-size: 13px;
+}
+
+
+/* =====================================
+   6. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 750px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .logo {
+        font-size: 17px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .welcome-container {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 45px 7%;
+    }
+
+    .welcome-content h1 {
+        font-size: 34px;
+    }
+
+    .welcome-content h2 {
+        font-size: 21px;
+    }
+
+    .welcome-decoration {
+        width: 100%;
+    }
+
+    .decoration-card {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .Calculator {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .buttons {
+        gap: 7px;
+    }
+
+    .buttons button {
+        padding: 13px;
+        font-size: 16px;
+    }
+
+    .calculator-heading h1 {
+        font-size: 25px;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+}
